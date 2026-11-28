@@ -1,0 +1,12 @@
+{
+  "name": "Paynet maketi",
+  "short_name": "Maket",
+  "description": "Mobil ilova interfeysi maketi (demo)",
+  "lang": "uz",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#16a34a"
+}
